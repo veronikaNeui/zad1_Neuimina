@@ -1,0 +1,8 @@
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\bin\Debug\zd1_cat.exe.config
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\bin\Debug\zd1_cat.exe
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\bin\Debug\zd1_cat.pdb
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\obj\Debug\zd1_cat.csproj.AssemblyReference.cache
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\obj\Debug\zd1_cat.csproj.CoreCompileInputs.cache
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\obj\Debug\zd1_cat.exe
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\obj\Debug\zd1_cat.pdb
+C:\Users\Nika\Desktop\В\УП.01.02\zd1_cat\zd1_cat\obj\Debug\zd1_cat.exe.config

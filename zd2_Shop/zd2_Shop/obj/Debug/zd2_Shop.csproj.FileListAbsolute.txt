@@ -1,0 +1,16 @@
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\bin\Debug\zd2_Shop.exe.config
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\bin\Debug\zd2_Shop.exe
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\bin\Debug\zd2_Shop.pdb
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.csproj.AssemblyReference.cache
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\MainWindow.g.cs
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\App.g.cs
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop_MarkupCompile.cache
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop_MarkupCompile.lref
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\MainWindow.baml
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.g.resources
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.Properties.Resources.resources
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.csproj.GenerateResource.cache
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.csproj.CoreCompileInputs.cache
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.exe
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.pdb
+C:\Users\Nika\Desktop\В\УП.01.02\zd2_Shop\zd2_Shop\obj\Debug\zd2_Shop.exe.config
